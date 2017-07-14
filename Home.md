@@ -2,9 +2,28 @@
 
 ## Behavioral Design Patterns
 
-### Observer
+### Observer Pattern
 
-El patron Observer esta dentro de la categoria de patrones de comportamiento, los cuales ofrecen guia sobre la comunicacion entre objetos en escenarios complejos. Observer sigue el modelo de un objeto al cual llamaremos el subject y un grupo de objetos observer que serán notificados de los cambios de estado del subject. 
+**Definición:** El patrón de diseño Observer está dentro de la categoría de patrones de comportamiento, los cuales ofrecen guía sobre la comunicación entre objetos en escenarios complejos. Observer sigue el modelo de un objeto al cual llamaremos el subject y un grupo de objetos observers que serán notificados de los cambios de estado del subject. 
+
+**Propósito:** Proporcionar una forma de resolver la comunicación de objetos de uno a muchos.
+
+**Cuando usar:**
+* Cuando varios objetos deben estar pendientes de los cambios de estado en otro.
+
+**Participantes:**
+_Subject_
+* Define los métodos para agregar y remover observers.
+* Define un método para notificar de sus cambios de estado.
+
+_Concrete Subject_
+* Implementa los métodos para agregar y remover observers.
+* Implementa un método para notificar de sus cambios de estado.
+
+Observer
+
+
+Concrete Observer
 
 ![](https://static.dzone.com/dz1/dz-files/observer_pattern.PNG)
 
