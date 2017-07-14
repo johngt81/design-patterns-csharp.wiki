@@ -33,4 +33,7 @@ _Ventajas:_
 _Desventajas_
 * No se especifica al receptor de una actualización. Se envía a todos.
 
+Malas prácticas
+Si no se implementa correctamente pueden ocurrir problemas de performance.
+
 ![](https://static.dzone.com/dz1/dz-files/observer_pattern.PNG)
